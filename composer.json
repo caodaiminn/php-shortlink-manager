@@ -1,0 +1,16 @@
+{
+    "name": "local/shortlink",
+    "description": "A private short link and QR code manager",
+    "type": "project",
+    "require": {
+        "php": "^8.2",
+        "ext-gd": "*",
+        "ext-mbstring": "*",
+        "ext-pdo_sqlite": "*",
+        "chillerlan/php-qrcode": "6.0.*"
+    },
+    "config": {
+        "sort-packages": true,
+        "platform": {"php": "8.2.9"}
+    }
+}

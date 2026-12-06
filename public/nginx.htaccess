@@ -1,0 +1,10 @@
+if ($uri ~* "^/(?:app|bin|deploy|var|vendor|backup)(?:/|$)") {
+    return 404;
+}
+if ($uri ~* "^/(?:composer\.(?:json|lock)|nginx\.htaccess)(?:/|$)") {
+    return 404;
+}
+if ($uri ~ "(^|/)\.") {
+    return 404;
+}
+try_files $uri $uri/ /index.php?$query_string;

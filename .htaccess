@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteRule ^(?:app|bin|deploy|var|vendor|backup)(?:/|$) - [R=404,L,NC]
+RewriteRule ^(?:composer\.(?:json|lock)|nginx\.htaccess)(?:/|$) - [R=404,L,NC]
